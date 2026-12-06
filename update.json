@@ -1,7 +1,7 @@
 {
-  "versionCode": 942097,
+  "versionCode": 942128,
   "versionName": "1.1",
-  "apkUrl": "https://github.com/lukecode2-realestate/zeus-tv-updates/releases/download/v942097/zeus.apk",
-  "sha256": "5b5b10c6e9774f3be30b2f0ce451828a2b8f2c8f260f8babdaa4720d6483d9d8",
-  "notes": "Test update: CC button for subtitles"
+  "apkUrl": "https://github.com/lukecode2-realestate/zeus-tv-updates/releases/download/v942128/zeus.apk",
+  "sha256": "a1849808aa1e090747294e29a900c5c2ec265fb14a5ceb3362491e07ab1c41a6",
+  "notes": "Subtitles CC button, no more stuck Refresh button, no Opening pop-up"
 }
